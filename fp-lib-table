@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "ltwoo_pcb")(type "KiCad")(uri "${KIPRJMOD}/ltwoo_pcb.pretty")(options "")(descr ""))
+)
