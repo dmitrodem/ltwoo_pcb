@@ -1401,8 +1401,8 @@
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
-			(property "Reference" "D"
-				(at 0 5.715 0)
+			(property "Reference" "LED2"
+				(at -0.127 8.89 0)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -1410,14 +1410,15 @@
 				)
 			)
 			(property "Value" "LED_Dual_KAKA"
-				(at 0 -6.35 0)
+				(at -0.127 8.89 0)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
+					(hide yes)
 				)
 			)
-			(property "Footprint" ""
+			(property "Footprint" "LED_SMD:LED_Kingbright_APHBM2012_2x1.25mm"
 				(at 0.762 0 0)
 				(effects
 					(font
@@ -1624,7 +1625,7 @@
 							)
 						)
 					)
-					(number "3"
+					(number "4"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1660,7 +1661,7 @@
 							)
 						)
 					)
-					(number "4"
+					(number "3"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -18234,7 +18235,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Crystal:Crystal_SMD_TXC_7M-4Pin_3.2x2.5mm"
+		(property "Footprint" "ltwoo_pcb:Crystal_SMD_TXC_7M-4Pin_3.2x2.5mm"
 			(at 288.29 90.17 0)
 			(effects
 				(font
@@ -25006,7 +25007,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Crystal:Crystal_SMD_TXC_7M-4Pin_3.2x2.5mm"
+		(property "Footprint" "ltwoo_pcb:Crystal_SMD_TXC_7M-4Pin_3.2x2.5mm"
 			(at 288.29 190.5 0)
 			(effects
 				(font

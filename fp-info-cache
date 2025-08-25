@@ -1,4 +1,4 @@
-22722458782776095
+22724214851804894
 Audio_Module
 Reverb_BTDR-1H
 Digital Reverberation Unit, http://www.belton.co.kr/inc/downfile.php?seq=17&file=pdf (footprint from http://www.uk-electronic.de/PDF/BTDR-1.pdf)
@@ -93236,6 +93236,13 @@ ltwoo_pcb
 Connector_Front_Derailleur
 
 
+0
+4
+4
+ltwoo_pcb
+Crystal_SMD_TXC_7M-4Pin_3.2x2.5mm
+SMD Crystal TXC 7M http://www.txccrystal.com/images/pdf/7m-accuracy.pdf, 3.2x2.5mm^2 package
+SMD SMT crystal
 0
 4
 4
