@@ -65,17 +65,6 @@
 		(layer "F.SilkS")
 		(uuid "b2842c0a-2c01-4021-982a-9347c1a107b0")
 	)
-	(fp_rect
-		(start -1.4 -1.1)
-		(end 1.4 1.1)
-		(stroke
-			(width 0.1)
-			(type default)
-		)
-		(fill no)
-		(layer "Margin")
-		(uuid "f5877a58-9869-4efb-a7b6-0f32298eaf76")
-	)
 	(fp_text user "${REFERENCE}"
 		(at 0 2.5 0)
 		(unlocked yes)

@@ -67,7 +67,7 @@
 	)
 	(fp_circle
 		(center 0 0)
-		(end 3.5 0)
+		(end 0.2 0)
 		(stroke
 			(width 0.1)
 			(type default)
@@ -94,6 +94,7 @@
 		(drill 1.2)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
+		(thermal_bridge_angle 0)
 		(uuid "aa28f274-4c5c-4b3d-a52d-1313a1a58a3b")
 	)
 	(pad "2" thru_hole oval
@@ -102,7 +103,7 @@
 		(drill oval 0.85 2.3)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(thermal_bridge_angle 45)
+		(thermal_bridge_angle 0)
 		(uuid "c83754ac-6104-498e-ae40-0f9d3b3bc944")
 	)
 	(pad "2" thru_hole oval
@@ -111,7 +112,7 @@
 		(drill oval 0.85 2.3)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(thermal_bridge_angle 45)
+		(thermal_bridge_angle 0)
 		(uuid "c0e952f7-d0b1-4f2c-92d0-1ccddfd0f3de")
 	)
 	(embedded_fonts no)

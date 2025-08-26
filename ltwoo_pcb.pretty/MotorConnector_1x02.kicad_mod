@@ -1,0 +1,176 @@
+(footprint "MotorConnector_1x02"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "Through hole straight pin header, 1x02, 2.54mm pitch, single row")
+	(tags "Through hole pin header THT 1x02 2.54mm single row")
+	(property "Reference" "REF**"
+		(at 0 -2.33 0)
+		(layer "F.SilkS")
+		(uuid "1882cdd3-09f7-4a4e-be7b-33c9c77c8f03")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "MotorConnector_1x02"
+		(at 0 4.87 0)
+		(layer "F.Fab")
+		(uuid "0dae9120-f9a3-4c29-ab08-35b68368d09a")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "3c04f1e7-7f98-4cbb-8d21-92b4a96cefd1")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "071d7efd-f4d2-48e7-aedf-bc49be9c2af4")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_line
+		(start -2.7 -1)
+		(end -2.7 1)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "4c579f0c-22ef-46f1-9321-ced1932e9de8")
+	)
+	(fp_line
+		(start -2.7 1)
+		(end 2.7 1)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "bbe4fc65-e3ef-4f3e-a8f2-a145d26dd2d0")
+	)
+	(fp_line
+		(start 2.7 -1)
+		(end -2.7 -1)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "0431df18-ccfa-43ed-988f-ccfa94f64588")
+	)
+	(fp_line
+		(start 2.7 1)
+		(end 2.7 -1)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "39e4174d-3678-46b7-8a86-e101b522ee01")
+	)
+	(fp_line
+		(start -2.7 -1)
+		(end 2.7 -1)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "6febb08f-4976-439b-a073-38d3b74479d4")
+	)
+	(fp_line
+		(start -2.7 1)
+		(end -2.7 -1)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "56968ee9-c95b-4291-bcb7-1793b34b76a2")
+	)
+	(fp_line
+		(start 2.7 -1)
+		(end 2.7 1)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "eecb46da-29c2-41e8-8b5f-45913974fea0")
+	)
+	(fp_line
+		(start 2.7 1)
+		(end -2.7 1)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "4862cb63-0472-41cc-a8df-0b9bad363bce")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 2.1 180)
+		(layer "F.Fab")
+		(uuid "37dcc22b-aaa5-40bf-8441-c3e442439a19")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole circle
+		(at -1.725 0)
+		(size 2 2)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(thermal_bridge_angle 90)
+		(uuid "2b0a2100-e129-47ab-bd5f-042914e5b9df")
+	)
+	(pad "2" thru_hole circle
+		(at 1.725 0)
+		(size 2 2)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(thermal_bridge_angle 90)
+		(uuid "09ceeb43-9fac-40b4-a3bb-4f36cdd20ed2")
+	)
+	(embedded_fonts no)
+	(model "${KICAD6_3DMODEL_DIR}/Connector_PinHeader_2.54mm.3dshapes/PinHeader_1x02_P2.54mm_Vertical.wrl"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)
