@@ -4,7 +4,7 @@
 	(generator_version "9.0")
 	(layer "F.Cu")
 	(property "Reference" "REF**"
-		(at 0 -0.5 0)
+		(at 0 -1.6 0)
 		(unlocked yes)
 		(layer "F.SilkS")
 		(uuid "850f049a-2b39-487d-9156-294f15559c28")
@@ -54,56 +54,6 @@
 		)
 	)
 	(attr smd)
-	(fp_line
-		(start -2.54 -1.143)
-		(end -2.54 1.143)
-		(stroke
-			(width 0.1)
-			(type default)
-		)
-		(layer "F.SilkS")
-		(uuid "8c95a23a-56a9-442f-9ac8-76f4251f1739")
-	)
-	(fp_line
-		(start -2.54 -1.143)
-		(end -2.413 -1.27)
-		(stroke
-			(width 0.1)
-			(type default)
-		)
-		(layer "F.SilkS")
-		(uuid "d0076e0b-1d85-403e-a3dc-b4f1d18be1a0")
-	)
-	(fp_line
-		(start -2.54 1.143)
-		(end 2.667 1.143)
-		(stroke
-			(width 0.1)
-			(type default)
-		)
-		(layer "F.SilkS")
-		(uuid "709440bb-40ee-436b-920b-0636bb3121f6")
-	)
-	(fp_line
-		(start 2.667 -1.27)
-		(end -2.413 -1.27)
-		(stroke
-			(width 0.1)
-			(type default)
-		)
-		(layer "F.SilkS")
-		(uuid "99607f91-14ad-4c79-ae7b-d8831837c9fe")
-	)
-	(fp_line
-		(start 2.667 1.143)
-		(end 2.667 -1.27)
-		(stroke
-			(width 0.1)
-			(type default)
-		)
-		(layer "F.SilkS")
-		(uuid "337d389c-b710-448e-8bac-4b3bc7cb682d")
-	)
 	(fp_text user "${REFERENCE}"
 		(at 0 2.5 0)
 		(unlocked yes)

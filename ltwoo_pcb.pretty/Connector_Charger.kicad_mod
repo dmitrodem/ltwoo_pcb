@@ -67,13 +67,13 @@
 	)
 	(fp_circle
 		(center 0 0)
-		(end 0.2 0)
+		(end 3.5 0)
 		(stroke
 			(width 0.1)
 			(type default)
 		)
 		(fill no)
-		(layer "Margin")
+		(layer "F.CrtYd")
 		(uuid "4941d510-e811-4d48-82fc-b3cb25211a30")
 	)
 	(fp_text user "${REFERENCE}"

@@ -55,17 +55,6 @@
 	)
 	(attr smd)
 	(fp_rect
-		(start -2.286 -1.143)
-		(end 2.286 1.143)
-		(stroke
-			(width 0.1)
-			(type default)
-		)
-		(fill no)
-		(layer "F.SilkS")
-		(uuid "af4f56ef-1b32-45ce-a261-97d7bb9a8c1d")
-	)
-	(fp_rect
 		(start -2.1 -1)
 		(end 2.1 1)
 		(stroke
@@ -73,7 +62,7 @@
 			(type default)
 		)
 		(fill no)
-		(layer "Margin")
+		(layer "F.CrtYd")
 		(uuid "55e09702-21c8-4292-abfa-e6f7572f9640")
 	)
 	(fp_text user "${REFERENCE}"
